@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Keyword Notifier</title>
+    <link rel="manifest" href="/manifest.json">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Auth Container -->
+        <div id="auth-container" class="container active">
+            <div class="glass-card auth-card">
+                <h1 class="logo-text"><i class="fab fa-telegram-plane"></i> TG Notify</h1>
+
+                <!-- Login Form -->
+                <form id="login-form">
+                    <h2>Welcome Back</h2>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="login-email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="login-password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Login</button>
+                    <p class="switch-text">Don't have an account? <a href="#" id="show-signup">Sign up</a></p>
+                </form>
+
+                <!-- Signup Form -->
+                <form id="signup-form" class="hidden">
+                    <h2>Create Account</h2>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="signup-email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="signup-password" placeholder="Password" required>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">I accept the terms & conditions</label>
+                    </div>
+                    <button type="submit" class="btn-primary">Sign Up</button>
+                    <p class="switch-text">Already have an account? <a href="#" id="show-login">Login</a></p>
+                </form>
+            </div>
+        </div>
+
+        <!-- Dashboard Container -->
+        <div id="dashboard-container" class="container hidden">
+            <nav class="glass-nav">
+                <div class="logo"><i class="fab fa-telegram-plane"></i> TG Notify</div>
+                <div class="nav-actions">
+                    <span id="user-email-display">user@example.com</span>
+                    <button id="logout-btn" class="btn-icon"><i class="fas fa-sign-out-alt"></i></button>
+                </div>
+            </nav>
+
+            <main class="dashboard-grid">
+                <!-- Status & Connection Card -->
+                <div class="glass-card status-card">
+                    <h3><i class="fas fa-plug"></i> Telegram Connection</h3>
+                    <div id="connection-status-ui">
+                        <p class="status-msg">Not Connected</p>
+                        <button id="connect-tg-btn" class="btn-secondary">Connect Account</button>
+                    </div>
+
+                    <!-- Phone Input Form -->
+                    <form id="tg-phone-form" class="hidden">
+                        <div class="input-group">
+                            <input type="text" id="phone-number" placeholder="+1234567890" required>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Code</button>
+                        <button type="button" class="btn-text" id="cancel-tg-connect">Cancel</button>
+                    </form>
+
+                    <!-- Code Verification Form -->
+                    <form id="tg-code-form" class="hidden">
+                        <div class="input-group">
+                            <input type="text" id="phone-code" placeholder="Enter Code" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="password" id="2fa-password" placeholder="2FA Password (Optional)">
+                        </div>
+                        <button type="submit" class="btn-primary">Verify</button>
+                    </form>
+                </div>
+
+                <!-- Keywords Card -->
+                <div class="glass-card keywords-card">
+                    <h3><i class="fas fa-tags"></i> Keywords</h3>
+                    <form id="add-keyword-form">
+                        <div class="input-group compact">
+                            <input type="text" id="new-keyword" placeholder="Add keyword..." required>
+                            <button type="submit" class="btn-icon-primary"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </form>
+                    <div id="keywords-list" class="keywords-list">
+                        <!-- Keywords injected here -->
+                    </div>
+                </div>
+
+                <!-- Live Feed Card -->
+                <div class="glass-card feed-card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-bolt"></i> Live Matches</h3>
+                        <button id="enable-push-btn" class="btn-small"><i class="fas fa-bell"></i> Enable Push</button>
+                    </div>
+                    <div id="feed-list" class="feed-list">
+                        <!-- Matches injected here -->
+                        <div class="empty-state">Waiting for new messages...</div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <div id="toast-container"></div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/vapid-config.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+
+</html>

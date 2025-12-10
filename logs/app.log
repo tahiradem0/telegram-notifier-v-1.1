@@ -1,0 +1,116 @@
+[2025-12-09T10:07:46.807Z] [INFO] Starting watcher for user 6937e0358e7e236debecf3e4
+[2025-12-09T10:08:14.624Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T10:08:14.630Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T10:08:14.634Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T10:08:14.638Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T10:08:23.993Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T10:08:23.996Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T10:09:19.699Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T10:09:19.703Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T10:10:44.080Z] [INFO] Starting watcher for user 6937e0358e7e236debecf3e4
+[2025-12-09T15:05:39.403Z] [INFO] Starting watcher for user 6937e0358e7e236debecf3e4
+[2025-12-09T15:07:10.118Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:07:10.123Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:07:56.936Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:07:56.940Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:08:27.524Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:08:27.528Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:09:34.363Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:09:34.366Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:10:42.600Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:10:42.664Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:10:42.671Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:10:42.674Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:10:52.097Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: a
+[2025-12-09T15:10:52.100Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:12:16.702Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:12:16.705Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:12:16.716Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:12:16.720Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:12:26.062Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: a
+[2025-12-09T15:12:26.066Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:12:26.077Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:12:26.082Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:12:53.995Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:12:53.999Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:14:35.363Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:14:35.369Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:14:53.684Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:14:53.687Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:15:04.392Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:15:04.402Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:15:04.520Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:15:04.522Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:15:30.377Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:15:30.381Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:16:19.772Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:16:19.775Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:16:19.783Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: a
+[2025-12-09T15:16:19.786Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:16:19.793Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:16:19.795Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:16:19.810Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:16:19.816Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:16:19.940Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:16:19.943Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:16:19.949Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:16:19.951Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:16:38.442Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:16:38.449Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:17:06.110Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:17:06.115Z] [ERROR] Error in watcher: ENOENT: no such file or directory, open 'C:\BUSINESS_STUDIO\Telegram-notifier-v-1.1\data\backups\6937e0358e7e236debecf3e4.json'
+[2025-12-09T15:43:24.246Z] [INFO] Starting watcher for user 6937e0358e7e236debecf3e4
+[2025-12-09T15:43:33.548Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: a
+[2025-12-09T15:44:20.574Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:44:20.638Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: a
+[2025-12-09T15:44:20.643Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-09T15:44:30.158Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:44:30.165Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: a
+[2025-12-09T15:44:30.174Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-09T15:46:26.932Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: a
+[2025-12-09T15:46:46.095Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-09T15:46:46.100Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: a
+[2025-12-09T15:46:46.104Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T03:30:30.530Z] [INFO] Starting watcher for user 6937e0358e7e236debecf3e4
+[2025-12-10T03:35:36.670Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T03:35:36.769Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: a
+[2025-12-10T03:35:36.893Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T03:36:31.638Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T03:36:31.677Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: a
+[2025-12-10T03:36:31.689Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T03:39:10.791Z] [INFO] Starting watcher for user 6937e0358e7e236debecf3e4
+[2025-12-10T03:40:12.236Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T03:40:12.387Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: a
+[2025-12-10T03:40:12.394Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T03:41:35.360Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T03:41:35.376Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: a
+[2025-12-10T03:41:35.390Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T03:44:50.941Z] [INFO] Starting watcher for user 6937e0358e7e236debecf3e4
+[2025-12-10T03:45:08.946Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T03:45:09.134Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: a
+[2025-12-10T03:45:09.147Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T03:45:45.685Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T03:48:22.417Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T03:48:22.438Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T03:49:36.244Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T03:49:36.258Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T03:50:50.508Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T03:50:50.529Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T03:52:22.842Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T03:52:22.864Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T03:52:32.073Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T03:52:32.091Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T04:00:25.340Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T04:00:25.850Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T04:01:02.473Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T04:01:02.887Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T04:01:02.933Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T04:01:02.960Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T04:01:04.115Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T04:01:04.315Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T04:01:39.197Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T04:01:39.260Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T04:03:57.318Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T04:03:57.337Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you
+[2025-12-10T04:04:34.176Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: hi
+[2025-12-10T04:04:34.220Z] [INFO] Match found for user 6937e0358e7e236debecf3e4: you

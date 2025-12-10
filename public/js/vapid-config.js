@@ -1,0 +1,1 @@
+window.VAPID_PUBLIC_KEY = 'BI9Lsgg6YItLOcmxnjcqcphs13sRUpE7Q4P77aRwZhS9tVQHgz6Woory-nIAAFvLoLmLtDkVc1uyrDR3srkrr8A';
