@@ -348,8 +348,6 @@ async function fetchMatches() {
 
 
 function addMatchToFeed(match, prepend = true) {
-    console.log('Adding match to feed (DEBUG):', match);
-
     // Remove empty state if exists
     const empty = feedList.querySelector('.empty-state');
     if (empty) empty.remove();
@@ -364,7 +362,6 @@ function addMatchToFeed(match, prepend = true) {
         if (match.chatId) {
             // User prefers web.telegram.org/a/#ID
             link = `https://web.telegram.org/a/#${match.chatId}`;
-            console.log('Generated fallback link for legacy match:', link);
         }
     }
 
@@ -373,11 +370,8 @@ function addMatchToFeed(match, prepend = true) {
         div.classList.add('clickable'); // Add class for styling
         div.style.cursor = 'pointer';
         div.onclick = (e) => {
-            console.log('Opening link:', link);
             window.open(link, '_blank');
         };
-    } else {
-        console.warn('Match has no valid link:', match);
     }
 
     const date = new Date(match.date).toLocaleTimeString();
