@@ -3,9 +3,12 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Notify-core</title>
     <link rel="manifest" href="/manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#ffffff">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="/css/style.css">
@@ -13,8 +16,40 @@
 
 <body>
     <div id="app">
+        <!-- Home / Info Container -->
+        <div id="home-container" class="container hidden">
+            <div class="glass-card info-card">
+                <h1 class="logo-text"><i class="fas fa-bullseye"></i> Notify-core</h1>
+                <p class="hero-text">Real-time Telegram Keyword Monitoring</p>
+
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <i class="fas fa-bolt"></i>
+                        <div>
+                            <h3>Instant Alerts</h3>
+                            <p>Get notified immediately when your keywords are mentioned.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <div>
+                            <h3>Secure Connection</h3>
+                            <p>Direct integration with Telegram using your own credentials.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div>
+                            <h3>PWA Ready</h3>
+                            <p>Install on your device for a native app experience.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <!-- Auth Container -->
-        <div id="auth-container" class="container active">
+        <div id="auth-container" class="container hidden">
             <div class="glass-card auth-card">
                 <h1 class="logo-text"><i class="fas fa-bullseye"></i> Notify-core</h1>
 
@@ -122,6 +157,22 @@
             </main>
         </div>
     </div>
+
+    <!-- Bottom Navigation -->
+    <nav id="bottom-nav">
+        <a href="#" class="nav-item" data-target="home">
+            <i class="fas fa-info-circle"></i>
+            <span>Info</span>
+        </a>
+        <a href="#" class="nav-item active" data-target="dashboard">
+            <i class="fas fa-chart-line"></i>
+            <span>Dashboard</span>
+        </a>
+        <a href="#" class="nav-item" data-target="auth">
+            <i class="fas fa-user"></i>
+            <span id="auth-nav-label">Login</span>
+        </a>
+    </nav>
 
     <div id="toast-container"></div>
 

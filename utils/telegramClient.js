@@ -52,9 +52,9 @@ class TelegramClientManager {
 
         const stringSession = new StringSession(sessionString);
         const client = new TelegramClient(stringSession, this.apiId, this.apiHash, {
-            connectionRetries: 20,
-            useWSS: false,
-            timeout: 300, // Increase global timeout
+            connectionRetries: 50,
+            useWSS: true, // Use WebSockets for better stability on Render
+            timeout: 300,
             autoReconnect: true,
         });
 

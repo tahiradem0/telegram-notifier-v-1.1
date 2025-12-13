@@ -6,6 +6,7 @@ let token = localStorage.getItem('token');
 let socket = null;
 
 // DOM Elements
+// DOM Elements
 const appDiv = document.getElementById('app');
 const authContainer = document.getElementById('auth-container');
 const dashboardContainer = document.getElementById('dashboard-container');
@@ -32,13 +33,60 @@ const keywordsList = document.getElementById('keywords-list');
 const feedList = document.getElementById('feed-list');
 const enablePushBtn = document.getElementById('enable-push-btn');
 
+// DOM Elements (New)
+const homeContainer = document.getElementById('home-container');
+const navItems = document.querySelectorAll('.nav-item');
+const authNavLabel = document.getElementById('auth-nav-label');
+
 // --- Initialization ---
 
 async function init() {
+    // Default to Dashboard (which handles auth check)
+    switchTab('dashboard');
+    updateAuthNav();
+}
+
+// --- Navigation ---
+
+function switchTab(tabId) {
+    // Update Nav UI
+    navItems.forEach(item => {
+        if (item.dataset.target === tabId) {
+            item.classList.add('active');
+        } else {
+            item.classList.remove('active');
+        }
+    });
+
+    // Hide all containers first
+    homeContainer.classList.add('hidden');
+    authContainer.classList.add('hidden');
+    dashboardContainer.classList.add('hidden');
+
+    // Logic per tab
+    if (tabId === 'home') {
+        homeContainer.classList.remove('hidden');
+    } else if (tabId === 'dashboard') {
+        if (token) {
+            showDashboard();
+        } else {
+            showAuth();
+        }
+    } else if (tabId === 'auth') {
+        if (token) {
+            // Already logged in, maybe show profile or just dashboard
+            showDashboard();
+        } else {
+            showAuth();
+        }
+    }
+}
+
+function updateAuthNav() {
     if (token) {
-        showDashboard();
+        authNavLabel.textContent = 'Profile'; // Or Logout
     } else {
-        showAuth();
+        authNavLabel.textContent = 'Login';
     }
 }
 
@@ -47,13 +95,18 @@ async function init() {
 function showAuth() {
     authContainer.classList.remove('hidden');
     dashboardContainer.classList.add('hidden');
+    // homeContainer handled by switchTab usually, but ensure it's hidden if called directly
+    homeContainer.classList.add('hidden');
     authContainer.classList.add('active');
+    updateAuthNav();
 }
 
 function showDashboard() {
     authContainer.classList.add('hidden');
     dashboardContainer.classList.remove('hidden');
+    homeContainer.classList.add('hidden');
     authContainer.classList.remove('active');
+    updateAuthNav();
 
     // Setup Socket
     try {
@@ -105,7 +158,7 @@ async function handleLogin(e) {
         if (res.ok) {
             token = data.token;
             localStorage.setItem('token', token);
-            showDashboard();
+            switchTab('dashboard'); // Switch to dashboard tab
             showToast('Logged in successfully', 'success');
         } else {
             showToast(data.msg, 'error');
@@ -132,7 +185,7 @@ async function handleSignup(e) {
         if (res.ok) {
             token = data.token;
             localStorage.setItem('token', token);
-            showDashboard();
+            switchTab('dashboard');
             showToast('Account created', 'success');
         } else {
             showToast(data.msg, 'error');
@@ -490,6 +543,16 @@ connectTgBtn.addEventListener('click', () => {
 cancelTgConnect.addEventListener('click', () => {
     tgPhoneForm.classList.add('hidden');
     connectionStatusUi.classList.remove('hidden');
+});
+
+// Nav Listeners
+navItems.forEach(item => {
+    item.addEventListener('click', (e) => {
+        e.preventDefault();
+        // If clicking inside the anchor, get the anchor
+        const target = e.currentTarget.dataset.target;
+        switchTab(target);
+    });
 });
 
 // Init

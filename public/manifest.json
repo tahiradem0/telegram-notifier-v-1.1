@@ -1,3 +1,12 @@
+{
+    "name": "Notify Core",
+    "short_name": "Notify",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#ffffff",
+    "icons": [
+        {
             "src": "https://cdn-icons-png.flaticon.com/512/2111/2111646.png",
             "sizes": "192x192",
             "type": "image/png"
