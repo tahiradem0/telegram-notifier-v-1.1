@@ -334,15 +334,22 @@ async function fetchMatches() {
         });
         if (res.ok) {
             const matches = await res.json();
-            // Clear feed first? Or just prepend?
-            // If we reload, feed is empty.
-            matches.reverse().forEach(m => addMatchToFeed(m)); // reverse to prepend correctly (oldest first in loop -> newest at top)
+            // Backend sends Newest...Oldest
+            // We want top of list = Newest.
+            // So we clear list, then append each item.
+            feedList.innerHTML = '';
+            if (matches.length === 0) {
+                feedList.innerHTML = '<div class="empty-state">Waiting for new messages...</div>';
+            }
+            matches.forEach(m => addMatchToFeed(m, false)); // false = append to bottom
         }
     } catch (err) { console.error(err); }
 }
 
 
-function addMatchToFeed(match) {
+function addMatchToFeed(match, prepend = true) {
+    console.log('Adding match to feed (DEBUG):', match);
+
     // Remove empty state if exists
     const empty = feedList.querySelector('.empty-state');
     if (empty) empty.remove();
@@ -350,10 +357,27 @@ function addMatchToFeed(match) {
     const div = document.createElement('div');
     div.className = 'feed-item';
 
+    // Link Logic
+    let link = match.link;
+    if (!link || link.trim() === '') {
+        // Fallback for legacy matches or missing links
+        if (match.chatId) {
+            // User prefers web.telegram.org/a/#ID
+            link = `https://web.telegram.org/a/#${match.chatId}`;
+            console.log('Generated fallback link for legacy match:', link);
+        }
+    }
+
     // Add clickable behavior if link exists
-    if (match.link) {
+    if (link && link.trim() !== '') {
+        div.classList.add('clickable'); // Add class for styling
         div.style.cursor = 'pointer';
-        div.onclick = () => window.open(match.link, '_blank');
+        div.onclick = (e) => {
+            console.log('Opening link:', link);
+            window.open(link, '_blank');
+        };
+    } else {
+        console.warn('Match has no valid link:', match);
     }
 
     const date = new Date(match.date).toLocaleTimeString();
@@ -368,13 +392,21 @@ function addMatchToFeed(match) {
     div.innerHTML = `
         <div class="meta">
             <span>${date}</span>
-            <span>Chat: ${match.chatId || 'unknown'}</span>
+            <span>${match.chatId || 'Chat'}</span>
         </div>
         <div>
             Found <span class="highlight">${match.keyword}</span> in: "${displayText}"
         </div>
+        ${(link && link.trim() !== '')
+            ? '<div class="tap-hint"><i class="fas fa-external-link-alt"></i> Tap to view</div>'
+            : '<div class="tap-hint" style="color:red;">No Link Available</div>'}
     `;
-    feedList.prepend(div);
+
+    if (prepend) {
+        feedList.prepend(div);
+    } else {
+        feedList.appendChild(div);
+    }
 }
 
 // --- PWA Push ---

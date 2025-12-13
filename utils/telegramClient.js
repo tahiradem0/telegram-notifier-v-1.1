@@ -89,11 +89,42 @@ class TelegramClientManager {
 
                         // Generate Link
                         let link = '';
-                        let chatIdStr = message.chatId ? message.chatId.toString() : '';
-                        if (chatIdStr.startsWith('-100')) {
-                            link = `https://t.me/c/${chatIdStr.substring(4)}/${message.id}`;
-                        } else {
-                            link = `https://t.me/c/${chatIdStr}/${message.id}`;
+                        let chatIdStr = '';
+
+                        try {
+                            const chat = await message.getChat();
+                            logger.log(`Chat details for match: ${chat ? (chat.username || chat.id) : 'null'}`); // DEBUG
+
+                            if (chat) {
+                                chatIdStr = chat.id ? chat.id.toString() : '';
+
+                                if (chat.username) {
+                                    link = `https://t.me/${chat.username}/${message.id}`;
+                                } else if (chat.id) {
+                                    // Private match or no username
+                                    // For private chats/channels without username, structure is usually /c/ID/MSG_ID
+                                    // The ID usually starts with -100 for channels which needs to be stripped for the link
+                                    let cleanId = chat.id.toString();
+                                    if (cleanId.startsWith('-100')) {
+                                        cleanId = cleanId.substring(4);
+                                    }
+                                    link = `https://t.me/c/${cleanId}/${message.id}`;
+                                }
+                            }
+                        } catch (chatErr) {
+                            logger.error('Error fetching chat details:', chatErr);
+                        }
+
+                        // Fallback/Ensure link exists if possible
+                        if (!link) {
+                            chatIdStr = message.chatId ? message.chatId.toString() : (chatIdStr || '');
+                            if (chatIdStr) {
+                                let cleanId = chatIdStr.toString();
+                                if (cleanId.startsWith('-100')) {
+                                    cleanId = cleanId.substring(4);
+                                }
+                                link = `https://t.me/c/${cleanId}/${message.id}`;
+                            }
                         }
 
                         // Prepare match object
@@ -103,7 +134,7 @@ class TelegramClientManager {
                             chatId: chatIdStr,
                             senderId: message.senderId ? message.senderId.toString() : 'unknown',
                             link: link,
-                            date: new Date()
+                            date: new Date().toISOString()
                         };
 
                         // 1. Emit socket event
