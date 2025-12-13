@@ -1,5 +1,5 @@
 {
-  "name": "telegram-notifier-v-1.1",
+  "name": "notify-core",
   "version": "1.0.0",
   "main": "server.js",
   "scripts": {
